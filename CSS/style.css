@@ -1,21 +1,26 @@
 body{
   margin: 20px 200px;
-  background-color: #4B81AD;
+  /*background-color: #4B81AD;*/
+  background-color: #E6E6E6;
 }
 
 .CV{
   display: flex;
   gap: 3px;
+  background-color: #4B81AD;
 }
 
 .informations_suplementaires{
   border: 2px solid white;
   flex: 1;
+  color: #E6E6E6;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
 }
 
 .photo{
-  height: 150px;
-  width: 150px;
+  height: 250px;
+  width: 250px;
   border-radius: 50%;
   object-fit: cover;
 }
@@ -24,12 +29,13 @@ body{
   display: flex;
   justify-content: center;
   align-items: center;
+  margin: 1.5rem 2rem;
 }
 
 .trait{
-  height: 1px;
-  background-color: white;
-  margin: 0 20px;
+  height: 0.2rem;
+  background-color: #E6E6E6;
+  margin: 1.5rem 2rem;
 }
 
 .barre {
@@ -78,10 +84,12 @@ body{
 
 .parcours{
   background-color: white;
+  padding-left: 50px;
 }
 
 .formation{
   background-color: white;
+  padding-left: 50px;
 }
 
 .telephone{
@@ -92,6 +100,10 @@ body{
 
 .telephone p{
   margin: 0;
+}
+
+.titre_parcours_formation{
+  text-decoration:underline;
 }
 
 .image_telephone{
@@ -148,4 +160,99 @@ body{
 
 .permis_conduire p{
   margin: 0;
+}
+
+
+/*Chatgpt code Debut*/
+
+.experience {
+  margin-bottom: 2rem;
+}
+
+/* Titre du poste */
+.poste {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+/* Période */
+.periode {
+  font-style: italic;
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+}
+
+/* Entreprise */
+.entreprise {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.nom-entreprise {
+  text-decoration: none;
+}
+
+/* Liste des missions */
+.missions {
+  list-style: none; /* on enlève les puces par défaut */
+  padding-left: 0;
+}
+
+.missions li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+/* Losange personnalisé */
+.missions li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  color: #4B81AD;
+}
+
+/*Chatgpt code Fin*/
+
+
+.section_formation {
+  margin-bottom: 2rem;
+}
+
+/* Titre du poste */
+.intitile_formation {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+/* Entreprise */
+.ecole {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.nom-ecole {
+  text-decoration: none;
+}
+
+/* Liste des missions */
+.missions {
+  list-style: none; /* on enlève les puces par défaut */
+  padding-left: 0;
+}
+
+.missions li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+/* Losange personnalisé */
+.missions li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  color: #4B81AD;
 }
